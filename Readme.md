@@ -1,4 +1,5 @@
 # 📊 Campus Placement Analytics Dashboard
+Dashboard Link- https://us3.ca.analytics.ibm.com/bi/?perspective=dashboard&pathRef=.my_folders%2FCampus%2BPlacement&action=view&mode=dashboard&subView=model000001969fac143b_00000000
 
 This project presents an **interactive placement analytics dashboard** built using **IBM Cognos Analytics**.  
 It provides insights into student demographics, academic performance, salary distribution, and placement statistics to help understand hiring trends.
